@@ -1,6 +1,6 @@
 {
   "name": "npm-repo-resolver-names",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Recursively walk npm dependencies and collect authentic package names as a pure array of strings.",
   "type": "module",
   "main": "./src/index.js",
